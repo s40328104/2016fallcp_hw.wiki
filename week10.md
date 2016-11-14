@@ -18,6 +18,6 @@ Web blog=Weblog(WWW -> browser)
 
  date
 
-pelican markdown html -pelican轉html檔
+pelican markdown html - pelican轉html檔
 
 
