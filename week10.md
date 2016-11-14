@@ -24,7 +24,7 @@ Web blog=Weblog(WWW -> browser)
 
  date
 
-pelican markdown html - pelican轉html檔
+pelican markdown html - pelican 將 markdown 格式內容轉為有架構的 html 
 
 
 
