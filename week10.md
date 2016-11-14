@@ -1,6 +1,6 @@
 #week10(2016/11/14)
 
-#leo editor:
+#上課內容:leo editor
 
 以程式方法管理資料
 
